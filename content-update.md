@@ -55,11 +55,19 @@ Do not write "Dr." until the diploma arrives (expected spring 2027).
 
 ## Page: Contact
 
-The old site has no contact section. Suggested minimal block, to be filled only with details David already publishes:
+Verified links (found on the official ZHAW staff profile and in ORCID, not guessed):
 
+> - ZHAW staff profile: [zhaw.ch/en/about-us/person/jagg](https://www.zhaw.ch/en/about-us/person/jagg) (German: https://www.zhaw.ch/de/ueber-uns/person/jagg)
+> - ORCID: [0000-0002-0634-9516](https://orcid.org/0000-0002-0634-9516) (the ORCID record lists davidjaggi.com as personal website)
+> - LinkedIn: [linkedin.com/in/davidjaggi](https://www.linkedin.com/in/davidjaggi/)
 > - GitHub: [github.com/davidjaggi](https://github.com/davidjaggi)
-> - ZHAW profile / email: *[David to supply the public ZHAW profile link]*
-> - LinkedIn: *[David to supply]*
+> - EconSight: [econsight.ch](https://www.econsight.ch)
+
+Left out because they could not be verified: Google Scholar (no profile found by search; David to send the URL) and X/Twitter (`twitter.com/DavidJaggi` answers 200 but that does not prove the account is his; add it if he confirms).
+
+## Photo
+
+File: `assets/david-jaggi.jpg` (300x300 px, in this PR branch). Source: ZHAW staff profile portrait, https://www.zhaw.ch/forschungsdaten/portraet/images/jagg.jpg (shown on https://www.zhaw.ch/en/about-us/person/jagg). Upload it in Publii as the author image (Authors > David > Image) and as the image on the About page. The photo is ZHAW's; keep it only if David is fine with reusing it. It is small, so use it at 300 px or less.
 
 ## Navigation menu (Publii > Menu)
 
@@ -69,8 +77,8 @@ Home, Research, Teaching, Notes (existing blog/tag listing), Contact.
 
 1. ~~Journal mention for "Greening the Deal"~~ Decided: list it as a working paper only, without journal name or R&R status.
 2. ~~EconSight~~ Decided: mention as an affiliation, one neutral line with link (site returns 200).
-3. Photo and CV: none on the current site. Provide a portrait and/or a CV PDF to link?
-4. Contact details: which public links should appear (ZHAW profile, LinkedIn, email)?
+3. ~~Photo/CV~~ Decided: photo only (ZHAW portrait, see Photo), no CV.
+4. Still open: Google Scholar URL, and confirm the X/Twitter handle.
 5. ~~Canonical domain~~ Decided: `https://davidjaggi.com`.
 
 ## External link check (HTTP status, 18 Dec 2026)
@@ -85,5 +93,8 @@ All 200 (no broken links):
 - https://www.zhaw.ch/en/sml/
 - https://github.com/davidjaggi
 - https://www.econsight.ch
+- https://www.zhaw.ch/en/about-us/person/jagg and /de/ueber-uns/person/jagg
+- https://orcid.org/0000-0002-0634-9516 (403 to scripts; verified via the ORCID API)
+- https://www.linkedin.com/in/davidjaggi/ (HTTP 999 bot block; URL taken from the ZHAW profile)
 
 Not checked: the Twitter and LinkedIn share links on the post (share endpoints, not content links).
