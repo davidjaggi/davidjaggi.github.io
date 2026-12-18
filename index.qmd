@@ -1,0 +1,12 @@
+---
+title: "David Jaggi"
+---
+
+PhD (UZH), defended 2026. Lecturer and researcher at the
+[ZHAW School of Management and Law](https://www.zhaw.ch/en/sml/), Institute of Wealth & Asset Management (IWA).
+
+My research covers innovation and patents, M&A and green innovation,
+sustainable finance, and AI/LLMs in finance. See [Research](research.qmd) and
+[Teaching](teaching.qmd).
+
+Code and data: [github.com/davidjaggi](https://github.com/davidjaggi)

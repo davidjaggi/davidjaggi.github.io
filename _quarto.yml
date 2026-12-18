@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: .
+  render:
+    - "*.qmd"
+    - "!README.md"
+
+website:
+  title: "David Jaggi"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: posts/oecd-env-tech-ipc-to-cpc-mapping.qmd
+        text: Notes
+  page-footer: "© David Jaggi"
+
+format:
+  html:
+    theme: cosmo
+    toc: false

@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "At the ZHAW School of Management and Law (IWA):\n\nCAS Agentic AI in Banking & Finance — from March 2027, co-run.\nWeiterbildungskurs Agentic AI in Financial Services — two-day course in 2027, with Patrick Hauf and Nicole Bellert.\nFinanceLab sessions in the MSc module Quantitative Investment Strategies."
+  },
+  {
+    "objectID": "posts/oecd-env-tech-ipc-to-cpc-mapping.html",
+    "href": "posts/oecd-env-tech-ipc-to-cpc-mapping.html",
+    "title": "OECD Env Tech: IPC to CPC Mapping",
+    "section": "",
+    "text": "The following article explains how the corresponding classes of IPC and CPC can be combined in order to be able to combine them with other datasets later on. The aim of this project is to create a dataset that allows for a statistical mapping between the green IPC and CPC classifications based on the OECD green technologies.\nThe contained classification can be enhanced using the Y02 classes."
+  },
+  {
+    "objectID": "posts/oecd-env-tech-ipc-to-cpc-mapping.html#oecd-environmental-technologies",
+    "href": "posts/oecd-env-tech-ipc-to-cpc-mapping.html#oecd-environmental-technologies",
+    "title": "OECD Env Tech: IPC to CPC Mapping",
+    "section": "OECD Environmental Technologies",
+    "text": "OECD Environmental Technologies\nIn principle, the method is based on the paper called “Measuring environmental innovation using patent data” by Hascic and Migotto from 2015. The paper contains a table in the appendix which lists the so-called “Search Strategies for the Identification of Selected Environment-Related Technologies (ENV-TECH)”. For the corresponding tables, the corresponding IPC or CPC class is given.\nIn a first step, I converted the table into an Excel file so that I could process it further using Python at a later stage. The Excel table can be found in the GitHub repository with the corresponding code.\nAlso included is an XML file that allows for a statistical mapping between the IPC and CPC classifications. For this first iteration I used all of the available mappings. In a second step, I will try to filter out the mappings that are not relevant for the IPC classification based on a specific level.\nThe final dataset env_tech_cpc.pkl contains the following columns.\n\n\n\nColumn Name\nDescription\n\n\n\n\nLevel 1\nFirst level of the patent search strategy\n\n\nLevel 2\nSecond level of the patent search strategy\n\n\nLevel 3\nThird level of the patent search strategy\n\n\nDescription\nDescription of the technology\n\n\nIPC and CPC Classes\nMixed classification codes\n\n\nExtended Classes\nClasses without implicit ranges\n\n\nGreen CPC\nCPC mapped classes\n\n\n\nPlease open an issue if you have any questions or suggestions.\nThe full code is available on GitHub."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "David Jaggi",
+    "section": "",
+    "text": "PhD (UZH), defended 2026. Lecturer and researcher at the ZHAW School of Management and Law, Institute of Wealth & Asset Management (IWA).\nMy research covers innovation and patents, M&A and green innovation, sustainable finance, and AI/LLMs in finance. See Research and Teaching.\nCode and data: github.com/davidjaggi"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Innovation and patents\nM&A and green innovation\nSustainable finance\nAI and large language models in finance"
+  },
+  {
+    "objectID": "research.html#areas",
+    "href": "research.html#areas",
+    "title": "Research",
+    "section": "",
+    "text": "Innovation and patents\nM&A and green innovation\nSustainable finance\nAI and large language models in finance"
+  },
+  {
+    "objectID": "research.html#working-papers",
+    "href": "research.html#working-papers",
+    "title": "Research",
+    "section": "Working papers",
+    "text": "Working papers\n\nGreening the Deal — M&A and green innovation."
+  },
+  {
+    "objectID": "research.html#data-and-code",
+    "href": "research.html#data-and-code",
+    "title": "Research",
+    "section": "Data and code",
+    "text": "Data and code\n\nOECD Env Tech: IPC to CPC mapping"
+  }
+]
