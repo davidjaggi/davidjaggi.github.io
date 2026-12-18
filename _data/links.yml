@@ -1,0 +1,9 @@
+# Contact links shown on the Contact page and in the footer.
+# To add one, append a line: - {name: "Name", url: "https://..."}
+- {name: "ZHAW staff profile", url: "https://www.zhaw.ch/en/about-us/person/jagg"}
+- {name: "ORCID", url: "https://orcid.org/0000-0002-0634-9516"}
+- {name: "Google Scholar", url: "https://scholar.google.com/citations?user=SU-pZoIAAAAJ"}
+- {name: "LinkedIn", url: "https://www.linkedin.com/in/davidjaggi/"}
+- {name: "GitHub", url: "https://github.com/davidjaggi"}
+- {name: "EconSight", url: "https://www.econsight.ch"}
+# - {name: "X / Twitter", url: "https://twitter.com/DavidJaggi"}   # left out until confirmed
