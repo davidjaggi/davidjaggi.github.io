@@ -5,8 +5,8 @@ layout: default
   <img src="{{ '/assets/david-jaggi.jpg' | relative_url }}" alt="Portrait of David Jaggi">
   <div>
     <h1>David Jaggi</h1>
-    <p>PhD student at the University of Zurich (UZH). Lecturer and researcher at the <a href="https://www.zhaw.ch/en/sml/">ZHAW School of Management and Law</a>, Institute of Wealth &amp; Asset Management (IWA).</p>
-    <p>Affiliation: <a href="https://www.econsight.ch">EconSight</a>, a patent analytics company.</p>
+    <p>I am a PhD student at the University of Zurich (UZH) and a lecturer and researcher at the <a href="https://www.zhaw.ch/en/sml/">ZHAW School of Management and Law</a>, Institute of Wealth &amp; Asset Management (IWA).</p>
+    <p>I am also affiliated with <a href="https://www.econsight.ch">EconSight</a>, an innovation and patent analytics company.</p>
   </div>
 </div>
 
