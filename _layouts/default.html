@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
+  {% if page.url == '/' %}{% seo title=false %}<title>{{ site.title }}</title>{% else %}{% seo %}{% endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
   <link rel="icon" href="{{ '/assets/favicon-32x32.png' | relative_url }}" type="image/png" sizes="32x32">
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
@@ -27,7 +27,7 @@
     <ul class="links">
       {% for l in site.data.links %}<li><a href="{{ l.url }}" rel="me">{{ l.name }}</a></li>{% endfor %}
     </ul>
-    <p>&copy; {{ site.time | date: "%Y" }} David Jaggi</p>
+    <p>&copy; {{ site.time | date: "%Y" }} David Jaggi · ZHAW School of Management and Law · EconSight</p>
   </footer>
 </body>
 </html>
